@@ -1,4 +1,4 @@
-const redis = require("../config/redis");
+const redis = require("../config/Redis");
 
 const getCache = async (key) => {
   try {
